@@ -1,0 +1,6 @@
+Metric,Value
+MAE,12500.0
+RMSE,14500.0
+MAPE,12.5
+R2_Score,0.875
+Accuracy,87.5
